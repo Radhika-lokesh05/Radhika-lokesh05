@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 198" width="760" height="198" role="img" aria-label="Right Now — Building, Learning, Reading">
+  <defs>
+    <linearGradient id="rnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="100%" stop-color="#0c1428"/>
+    </linearGradient>
+    <linearGradient id="rnBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#247bff"/>
+      <stop offset="100%" stop-color="#ff354f"/>
+    </linearGradient>
+    <pattern id="rnDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" opacity="0.16"/>
+    </pattern>
+    <filter id="rnGlow" x="-8%" y="-8%" width="116%" height="116%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes seqCard1 {
+        0%, 30% { transform: translateY(-4px); stroke: #247bff; opacity: 1; }
+        36%, 100% { transform: translateY(0px); stroke: #1e2d4d; opacity: 0.78; }
+      }
+      @keyframes seqCard2 {
+        0%, 32% { transform: translateY(0px); stroke: #1e2d4d; opacity: 0.78; }
+        33%, 63% { transform: translateY(-4px); stroke: #ff354f; opacity: 1; }
+        69%, 100% { transform: translateY(0px); stroke: #1e2d4d; opacity: 0.78; }
+      }
+      @keyframes seqCard3 {
+        0%, 65% { transform: translateY(0px); stroke: #1e2d4d; opacity: 0.78; }
+        66%, 96% { transform: translateY(-4px); stroke: #247bff; opacity: 1; }
+        100% { transform: translateY(0px); stroke: #1e2d4d; opacity: 0.78; }
+      }
+      .card-1 { animation: seqCard1 6s ease-in-out infinite; }
+      .card-2 { animation: seqCard2 6s ease-in-out infinite; }
+      .card-3 { animation: seqCard3 6s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .card-1, .card-2, .card-3 { animation: none !important; opacity: 1 !important; transform: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="752" height="190" rx="20" fill="url(#rnBg)"/>
+  <rect x="4" y="4" width="752" height="190" rx="20" fill="url(#rnDots)"/>
+  <rect x="4" y="4" width="752" height="190" rx="20" fill="none" stroke="url(#rnBorder)" stroke-width="2" filter="url(#rnGlow)" opacity="0.9"/>
+
+  <circle cx="34" cy="36" r="5" fill="#ff354f"/>
+  <text x="50" y="42" class="sans" font-size="19" font-weight="700" fill="#f8fafc">Right Now</text>
+
+  <g transform="translate(26, 66)">
+    <g class="card-1">
+      <rect x="0" y="0" width="224" height="104" rx="14" fill="#0d152a" stroke="#1e2d4d" stroke-width="1.8"/>
+      <rect x="0" y="0" width="224" height="3" rx="1.5" fill="#247bff"/>
+      <circle cx="30" cy="38" r="10" fill="#102247" stroke="#247bff" stroke-width="1.4"/>
+      <path d="M26 38 L29 41 L35 35" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="52" y="44" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Building</text>
+      <rect x="20" y="68" width="44" height="4" rx="2" fill="#247bff" opacity="0.7"/>
+      <rect x="70" y="68" width="18" height="4" rx="2" fill="#334155"/>
+    </g>
+  </g>
+
+  <g transform="translate(268, 66)">
+    <g class="card-2">
+      <rect x="0" y="0" width="224" height="104" rx="14" fill="#0d152a" stroke="#1e2d4d" stroke-width="1.8"/>
+      <rect x="0" y="0" width="224" height="3" rx="1.5" fill="#ff354f"/>
+      <circle cx="30" cy="38" r="10" fill="#2a1220" stroke="#ff354f" stroke-width="1.4"/>
+      <circle cx="30" cy="38" r="3.5" fill="#ff354f"/>
+      <text x="52" y="44" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Learning</text>
+      <rect x="20" y="68" width="44" height="4" rx="2" fill="#ff354f" opacity="0.7"/>
+      <rect x="70" y="68" width="18" height="4" rx="2" fill="#334155"/>
+    </g>
+  </g>
+
+  <g transform="translate(510, 66)">
+    <g class="card-3">
+      <rect x="0" y="0" width="224" height="104" rx="14" fill="#0d152a" stroke="#1e2d4d" stroke-width="1.8"/>
+      <rect x="0" y="0" width="224" height="3" rx="1.5" fill="url(#rnBorder)"/>
+      <circle cx="30" cy="38" r="10" fill="#102247" stroke="#247bff" stroke-width="1.4"/>
+      <rect x="26" y="34" width="8" height="8" rx="1.5" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="52" y="44" class="sans" font-size="18" font-weight="700" fill="#f8fafc">Reading</text>
+      <rect x="20" y="68" width="44" height="4" rx="2" fill="#60a5fa" opacity="0.7"/>
+      <rect x="70" y="68" width="18" height="4" rx="2" fill="#334155"/>
+    </g>
+  </g>
+</svg>

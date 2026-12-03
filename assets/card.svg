@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 326" width="600" height="326" role="img" aria-label="Radhika L. — Collectible Developer Trading Card">
   <defs>
     <linearGradient id="cdBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b16"/>
-      <stop offset="55%" stop-color="#0d152c"/>
-      <stop offset="100%" stop-color="#130b1f"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#121923"/>
+      <stop offset="100%" stop-color="#14111a"/>
     </linearGradient>
     <linearGradient id="cdBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#247bff"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#247bff"/>
       <stop offset="100%" stop-color="#ff354f"/>
     </linearGradient>
     <linearGradient id="cdShine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#93c5fd" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#fda4af" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#58a6ff" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#ff354f" stop-opacity="0.1"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <pattern id="cdDots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#60a5fa" opacity="0.2"/>
+      <circle cx="2" cy="2" r="0.9" fill="#30363d" opacity="0.6"/>
     </pattern>
     <clipPath id="cdCardClip">
-      <rect x="6" y="6" width="588" height="314" rx="22"/>
+      <rect x="6" y="6" width="588" height="314" rx="18"/>
     </clipPath>
     <filter id="cdGlow" x="-10%" y="-10%" width="120%" height="120%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -50,38 +50,37 @@
     </style>
   </defs>
 
-  <rect x="6" y="6" width="588" height="314" rx="22" fill="url(#cdBg)"/>
-  <rect x="6" y="6" width="588" height="314" rx="22" fill="url(#cdDots)"/>
+  <rect x="6" y="6" width="588" height="314" rx="18" fill="url(#cdBg)"/>
+  <rect x="6" y="6" width="588" height="314" rx="18" fill="url(#cdDots)"/>
 
-  <rect x="24" y="6" width="552" height="4" rx="2" fill="url(#cdBorder)"/>
-  <text x="28" y="42" class="mono" font-size="12" font-weight="700" fill="#60a5fa" letter-spacing="1">DEVELOPER EDITION // #001</text>
-  <rect x="434" y="24" width="138" height="26" rx="13" fill="#0d1b36" stroke="#247bff" stroke-opacity="0.65" stroke-width="1.1"/>
+  <rect x="24" y="6" width="552" height="3.5" rx="1.75" fill="url(#cdBorder)"/>
+  <text x="28" y="42" class="mono" font-size="12" font-weight="700" fill="#58a6ff" letter-spacing="1">DEVELOPER EDITION // #001</text>
+  <rect x="434" y="24" width="138" height="26" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
   <circle cx="451" cy="37" r="4" fill="#ff354f" class="card-dot"/>
-  <text x="463" y="41" class="mono" font-size="12" font-weight="700" fill="#f1f5f9">COLLECTIBLE</text>
+  <text x="463" y="41" class="mono" font-size="12" font-weight="700" fill="#f0f6fc">COLLECTIBLE</text>
 
-  <!-- Identity Header (no photo) -->
-  <text x="28" y="88" class="sans" font-size="32" font-weight="800" fill="#f8fafc">Radhika L.</text>
-  <rect x="210" y="64" width="218" height="28" rx="14" fill="#101f3d" stroke="#247bff" stroke-opacity="0.6" stroke-width="1.1"/>
-  <text x="319" y="82.5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#93c5fd">AI &amp; Data Science Student</text>
-  <text x="28" y="118" class="mono" font-size="12.5" fill="#94a3b8">@Radhika-lokesh05 · Sambhram Institute of Technology</text>
+  <text x="28" y="88" class="sans" font-size="32" font-weight="800" fill="#f0f6fc">Radhika L.</text>
+  <rect x="210" y="64" width="218" height="28" rx="14" fill="#161b22" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <text x="319" y="82.5" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#58a6ff">AI &amp; Data Science Student</text>
+  <text x="28" y="118" class="mono" font-size="12.5" fill="#8b949e">@Radhika-lokesh05 · Sambhram Institute of Technology</text>
 
-  <line x1="28" y1="138" x2="572" y2="138" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="28" y1="138" x2="572" y2="138" stroke="#30363d" stroke-width="1"/>
 
-  <rect x="28" y="154" width="544" height="40" rx="10" fill="#0b1327" stroke="#247bff" stroke-opacity="0.5" stroke-width="1.1"/>
-  <circle cx="46" cy="174" r="4.5" fill="#247bff"/>
-  <text x="60" y="179" class="sans" font-size="14" font-weight="600" fill="#f1f5f9">Solved 100+ problems on LeetCode.</text>
+  <rect x="28" y="154" width="544" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="46" cy="174" r="4.5" fill="#3fb950"/>
+  <text x="60" y="179" class="sans" font-size="14" font-weight="600" fill="#e6edf3">Solved 100+ problems on LeetCode.</text>
 
-  <rect x="28" y="204" width="544" height="40" rx="10" fill="#0b1327" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1.1"/>
-  <circle cx="46" cy="224" r="4.5" fill="#ff354f"/>
-  <text x="60" y="229" class="sans" font-size="14" font-weight="600" fill="#f1f5f9">Interested in AI, ML and Deep Learning.</text>
+  <rect x="28" y="204" width="544" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="46" cy="224" r="4.5" fill="#58a6ff"/>
+  <text x="60" y="229" class="sans" font-size="14" font-weight="600" fill="#e6edf3">Interested in AI, ML and Deep Learning.</text>
 
-  <rect x="28" y="254" width="544" height="40" rx="10" fill="#0b1327" stroke="#247bff" stroke-opacity="0.5" stroke-width="1.1"/>
-  <circle cx="46" cy="274" r="4.5" fill="#247bff"/>
-  <text x="60" y="279" class="sans" font-size="14" font-weight="600" fill="#f1f5f9">Interested in Software Engineering and Open Source Contribution.</text>
+  <rect x="28" y="254" width="544" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <circle cx="46" cy="274" r="4.5" fill="#ff354f"/>
+  <text x="60" y="279" class="sans" font-size="14" font-weight="600" fill="#e6edf3">Interested in Software Engineering and Open Source Contribution.</text>
 
   <g clip-path="url(#cdCardClip)">
     <rect x="0" y="0" width="150" height="340" fill="url(#cdShine)" class="sweep-beam"/>
   </g>
 
-  <rect x="6" y="6" width="588" height="314" rx="22" fill="none" stroke="url(#cdBorder)" stroke-width="2.2" filter="url(#cdGlow)"/>
+  <rect x="6" y="6" width="588" height="314" rx="18" fill="none" stroke="url(#cdBorder)" stroke-width="1.8" filter="url(#cdGlow)"/>
 </svg>

@@ -1,14 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 514" width="760" height="514" role="img" aria-label="Radhika L. — Tech Stack Keyboard">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 464" width="780" height="464" role="img" aria-label="Radhika L. — Tech Toolkit">
   <defs>
     <linearGradient id="tkBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070b16"/>
-      <stop offset="100%" stop-color="#0b1224"/>
+      <stop offset="55%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#070b16"/>
     </linearGradient>
     <linearGradient id="tkBorder" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#247bff"/>
       <stop offset="50%" stop-color="#7c3aed"/>
       <stop offset="100%" stop-color="#ff354f"/>
     </linearGradient>
+    <radialGradient id="tkBlueGlow" cx="18%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#247bff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tkRedGlow" cx="84%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="tkDots" width="18" height="18" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#247bff" opacity="0.18"/>
     </pattern>
@@ -22,245 +31,347 @@
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-      @keyframes keyPress {
+      @keyframes keyTap {
         0%, 6%, 100% { transform: translateY(0px); }
         3% { transform: translateY(3px); }
       }
-      .key-0 { animation: keyPress 7.56s ease-in-out 0.0s infinite; } .key-1 { animation: keyPress 7.56s ease-in-out 0.28s infinite; } .key-2 { animation: keyPress 7.56s ease-in-out 0.56s infinite; } .key-3 { animation: keyPress 7.56s ease-in-out 0.84s infinite; } .key-4 { animation: keyPress 7.56s ease-in-out 1.12s infinite; } .key-5 { animation: keyPress 7.56s ease-in-out 1.4s infinite; } .key-6 { animation: keyPress 7.56s ease-in-out 1.68s infinite; } .key-7 { animation: keyPress 7.56s ease-in-out 1.96s infinite; } .key-8 { animation: keyPress 7.56s ease-in-out 2.24s infinite; } .key-9 { animation: keyPress 7.56s ease-in-out 2.52s infinite; } .key-10 { animation: keyPress 7.56s ease-in-out 2.8s infinite; } .key-11 { animation: keyPress 7.56s ease-in-out 3.08s infinite; } .key-12 { animation: keyPress 7.56s ease-in-out 3.36s infinite; } .key-13 { animation: keyPress 7.56s ease-in-out 3.64s infinite; } .key-14 { animation: keyPress 7.56s ease-in-out 3.92s infinite; } .key-15 { animation: keyPress 7.56s ease-in-out 4.2s infinite; } .key-16 { animation: keyPress 7.56s ease-in-out 4.48s infinite; } .key-17 { animation: keyPress 7.56s ease-in-out 4.76s infinite; } .key-18 { animation: keyPress 7.56s ease-in-out 5.04s infinite; } .key-19 { animation: keyPress 7.56s ease-in-out 5.32s infinite; } .key-20 { animation: keyPress 7.56s ease-in-out 5.6s infinite; } .key-21 { animation: keyPress 7.56s ease-in-out 5.88s infinite; } .key-22 { animation: keyPress 7.56s ease-in-out 6.16s infinite; } .key-23 { animation: keyPress 7.56s ease-in-out 6.44s infinite; } .key-24 { animation: keyPress 7.56s ease-in-out 6.72s infinite; } .key-25 { animation: keyPress 7.56s ease-in-out 7.0s infinite; } .key-26 { animation: keyPress 7.56s ease-in-out 7.28s infinite; }
+      @keyframes keyGlow {
+        0%, 6%, 100% { fill: #101a34; stroke-opacity: 0.55; }
+        3% { fill: #17274d; stroke-opacity: 1; }
+      }
+      @keyframes headerDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .hd-dot { animation: headerDot 2.2s ease-in-out infinite; }
+            .key-0 { animation: keyTap 7.56s ease-in-out 0.0s infinite; }
+      .key-cap-0 { animation: keyGlow 7.56s ease-in-out 0.0s infinite; }
+      .key-1 { animation: keyTap 7.56s ease-in-out 0.28s infinite; }
+      .key-cap-1 { animation: keyGlow 7.56s ease-in-out 0.28s infinite; }
+      .key-2 { animation: keyTap 7.56s ease-in-out 0.56s infinite; }
+      .key-cap-2 { animation: keyGlow 7.56s ease-in-out 0.56s infinite; }
+      .key-3 { animation: keyTap 7.56s ease-in-out 0.84s infinite; }
+      .key-cap-3 { animation: keyGlow 7.56s ease-in-out 0.84s infinite; }
+      .key-4 { animation: keyTap 7.56s ease-in-out 1.12s infinite; }
+      .key-cap-4 { animation: keyGlow 7.56s ease-in-out 1.12s infinite; }
+      .key-5 { animation: keyTap 7.56s ease-in-out 1.4s infinite; }
+      .key-cap-5 { animation: keyGlow 7.56s ease-in-out 1.4s infinite; }
+      .key-6 { animation: keyTap 7.56s ease-in-out 1.68s infinite; }
+      .key-cap-6 { animation: keyGlow 7.56s ease-in-out 1.68s infinite; }
+      .key-7 { animation: keyTap 7.56s ease-in-out 1.96s infinite; }
+      .key-cap-7 { animation: keyGlow 7.56s ease-in-out 1.96s infinite; }
+      .key-8 { animation: keyTap 7.56s ease-in-out 2.24s infinite; }
+      .key-cap-8 { animation: keyGlow 7.56s ease-in-out 2.24s infinite; }
+      .key-9 { animation: keyTap 7.56s ease-in-out 2.52s infinite; }
+      .key-cap-9 { animation: keyGlow 7.56s ease-in-out 2.52s infinite; }
+      .key-10 { animation: keyTap 7.56s ease-in-out 2.8s infinite; }
+      .key-cap-10 { animation: keyGlow 7.56s ease-in-out 2.8s infinite; }
+      .key-11 { animation: keyTap 7.56s ease-in-out 3.08s infinite; }
+      .key-cap-11 { animation: keyGlow 7.56s ease-in-out 3.08s infinite; }
+      .key-12 { animation: keyTap 7.56s ease-in-out 3.36s infinite; }
+      .key-cap-12 { animation: keyGlow 7.56s ease-in-out 3.36s infinite; }
+      .key-13 { animation: keyTap 7.56s ease-in-out 3.64s infinite; }
+      .key-cap-13 { animation: keyGlow 7.56s ease-in-out 3.64s infinite; }
+      .key-14 { animation: keyTap 7.56s ease-in-out 3.92s infinite; }
+      .key-cap-14 { animation: keyGlow 7.56s ease-in-out 3.92s infinite; }
+      .key-15 { animation: keyTap 7.56s ease-in-out 4.2s infinite; }
+      .key-cap-15 { animation: keyGlow 7.56s ease-in-out 4.2s infinite; }
+      .key-16 { animation: keyTap 7.56s ease-in-out 4.48s infinite; }
+      .key-cap-16 { animation: keyGlow 7.56s ease-in-out 4.48s infinite; }
+      .key-17 { animation: keyTap 7.56s ease-in-out 4.76s infinite; }
+      .key-cap-17 { animation: keyGlow 7.56s ease-in-out 4.76s infinite; }
+      .key-18 { animation: keyTap 7.56s ease-in-out 5.04s infinite; }
+      .key-cap-18 { animation: keyGlow 7.56s ease-in-out 5.04s infinite; }
+      .key-19 { animation: keyTap 7.56s ease-in-out 5.32s infinite; }
+      .key-cap-19 { animation: keyGlow 7.56s ease-in-out 5.32s infinite; }
+      .key-20 { animation: keyTap 7.56s ease-in-out 5.6s infinite; }
+      .key-cap-20 { animation: keyGlow 7.56s ease-in-out 5.6s infinite; }
+      .key-21 { animation: keyTap 7.56s ease-in-out 5.88s infinite; }
+      .key-cap-21 { animation: keyGlow 7.56s ease-in-out 5.88s infinite; }
+      .key-22 { animation: keyTap 7.56s ease-in-out 6.16s infinite; }
+      .key-cap-22 { animation: keyGlow 7.56s ease-in-out 6.16s infinite; }
+      .key-23 { animation: keyTap 7.56s ease-in-out 6.44s infinite; }
+      .key-cap-23 { animation: keyGlow 7.56s ease-in-out 6.44s infinite; }
+      .key-24 { animation: keyTap 7.56s ease-in-out 6.72s infinite; }
+      .key-cap-24 { animation: keyGlow 7.56s ease-in-out 6.72s infinite; }
+      .key-25 { animation: keyTap 7.56s ease-in-out 7.0s infinite; }
+      .key-cap-25 { animation: keyGlow 7.56s ease-in-out 7.0s infinite; }
+      .key-26 { animation: keyTap 7.56s ease-in-out 7.28s infinite; }
+      .key-cap-26 { animation: keyGlow 7.56s ease-in-out 7.28s infinite; }
       @media (prefers-reduced-motion: reduce) {
-        [class*="key-"] { animation: none !important; transform: none !important; }
+        [class*="key-"], .hd-dot { animation: none !important; transform: none !important; }
       }
     </style>
   </defs>
 
-  <rect x="4" y="4" width="752" height="506" rx="20" fill="url(#tkBg)"/>
-  <rect x="4" y="4" width="752" height="506" rx="20" fill="url(#tkDots)"/>
-  <rect x="4" y="4" width="752" height="506" rx="20" fill="none" stroke="url(#tkBorder)" stroke-width="2" filter="url(#tkGlow)" opacity="0.9"/>
+  <rect x="4" y="4" width="772" height="456" rx="20" fill="url(#tkBg)"/>
+  <rect x="4" y="4" width="772" height="456" rx="20" fill="url(#tkBlueGlow)"/>
+  <rect x="4" y="4" width="772" height="456" rx="20" fill="url(#tkRedGlow)"/>
+  <rect x="4" y="4" width="772" height="456" rx="20" fill="url(#tkDots)"/>
+  <rect x="4" y="4" width="772" height="456" rx="20" fill="none" stroke="url(#tkBorder)" stroke-width="2" filter="url(#tkGlow)" opacity="0.9"/>
 
-  <circle cx="34" cy="36" r="5" fill="#247bff"/>
-  <text x="50" y="42" class="sans" font-size="19" font-weight="700" fill="#f8fafc">Tech Toolkit</text>
-  <text x="172" y="41" class="mono" font-size="12" fill="#94a3b8">// mechanical_stack</text>
+  <!-- Header -->
+  <circle cx="34" cy="38" r="5" fill="#247bff" class="hd-dot"/>
+  <text x="50" y="44" class="sans" font-size="20" font-weight="800" fill="#f8fafc">Tech Toolkit</text>
+  <rect x="646" y="25" width="108" height="26" rx="13" fill="#0d1730" stroke="#247bff" stroke-opacity="0.55" stroke-width="1.1"/>
+  <text x="700" y="42" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#93c5fd">CORE STACK</text>
 
-  <text x="26" y="89" class="mono" font-size="12" font-weight="700" fill="#247bff">PROGRAMMING</text>
-  <g transform="translate(144, 68)">
-    <rect x="0" y="4" width="72" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-0">
-      <rect x="0" y="0" width="72" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="66" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="36.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Python</text>
+  <!-- Programming -->
+  <g transform="translate(26, 72)">
+    <rect x="0" y="0" width="354" height="126" rx="14" fill="#0b1224" stroke="#1e2d4d" stroke-width="1.3"/>
+    <rect x="0" y="0" width="354" height="3" rx="1.5" fill="#247bff" opacity="0.9"/>
+    <circle cx="18" cy="21" r="4" fill="#247bff"/>
+    <text x="30" y="25.5" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">PROGRAMMING</text>
+    <g transform="translate(14.0, 40)">
+      <rect x="0" y="4" width="81.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-0">
+        <rect x="0" y="0" width="81.5" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-0"/>
+        <line x1="6" y1="2" x2="75.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="40.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Python</text>
+      </g>
+    </g>
+    <g transform="translate(103.5, 40)">
+      <rect x="0" y="4" width="54.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-1">
+        <rect x="0" y="0" width="54.5" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-1"/>
+        <line x1="6" y1="2" x2="48.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="27.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">SQL</text>
+      </g>
+    </g>
+    <g transform="translate(14.0, 80)">
+      <rect x="0" y="4" width="247.6" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-2">
+        <rect x="0" y="0" width="247.6" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-2"/>
+        <line x1="6" y1="2" x2="241.6" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="123.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Data Structures &amp; Algorithms</text>
+      </g>
     </g>
   </g>
-  <g transform="translate(224, 68)">
-    <rect x="0" y="4" width="56" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-1">
-      <rect x="0" y="0" width="56" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="50" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="28.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">SQL</text>
+  <!-- AI / ML -->
+  <g transform="translate(400, 72)">
+    <rect x="0" y="0" width="354" height="126" rx="14" fill="#0b1224" stroke="#1e2d4d" stroke-width="1.3"/>
+    <rect x="0" y="0" width="354" height="3" rx="1.5" fill="#ff354f" opacity="0.9"/>
+    <circle cx="18" cy="21" r="4" fill="#ff354f"/>
+    <text x="30" y="25.5" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">AI / ML</text>
+    <g transform="translate(14.0, 40)">
+      <rect x="0" y="4" width="172.6" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-3">
+        <rect x="0" y="0" width="172.6" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-3"/>
+        <line x1="6" y1="2" x2="166.6" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="86.3" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Machine Learning</text>
+      </g>
+    </g>
+    <g transform="translate(194.6, 40)">
+      <rect x="0" y="4" width="145.4" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-4">
+        <rect x="0" y="0" width="145.4" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-4"/>
+        <line x1="6" y1="2" x2="139.4" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="72.7" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Deep Learning</text>
+      </g>
+    </g>
+    <g transform="translate(14.0, 80)">
+      <rect x="0" y="4" width="51.9" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-5">
+        <rect x="0" y="0" width="51.9" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-5"/>
+        <line x1="6" y1="2" x2="45.9" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="26.0" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">RAG</text>
+      </g>
+    </g>
+    <g transform="translate(73.9, 80)">
+      <rect x="0" y="4" width="51.9" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-6">
+        <rect x="0" y="0" width="51.9" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-6"/>
+        <line x1="6" y1="2" x2="45.9" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="26.0" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">MCP</text>
+      </g>
+    </g>
+    <g transform="translate(133.8, 80)">
+      <rect x="0" y="4" width="60.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-7">
+        <rect x="0" y="0" width="60.5" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-7"/>
+        <line x1="6" y1="2" x2="54.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="30.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">LLMs</text>
+      </g>
+    </g>
+    <g transform="translate(202.3, 80)">
+      <rect x="0" y="4" width="137.7" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-8">
+        <rect x="0" y="0" width="137.7" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-8"/>
+        <line x1="6" y1="2" x2="131.7" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="68.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Data Analysis</text>
+      </g>
     </g>
   </g>
-  <g transform="translate(288, 68)">
-    <rect x="0" y="4" width="244" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-2">
-      <rect x="0" y="0" width="244" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="238" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="122.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Data Structures &amp; Algorithms</text>
+  <!-- Libraries -->
+  <g transform="translate(26, 212)">
+    <rect x="0" y="0" width="354" height="126" rx="14" fill="#0b1224" stroke="#1e2d4d" stroke-width="1.3"/>
+    <rect x="0" y="0" width="354" height="3" rx="1.5" fill="#ff354f" opacity="0.9"/>
+    <circle cx="18" cy="21" r="4" fill="#ff354f"/>
+    <text x="30" y="25.5" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">LIBRARIES</text>
+    <g transform="translate(14.0, 40)">
+      <rect x="0" y="4" width="81.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-9">
+        <rect x="0" y="0" width="81.5" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-9"/>
+        <line x1="6" y1="2" x2="75.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="40.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">OpenCV</text>
+      </g>
+    </g>
+    <g transform="translate(103.5, 40)">
+      <rect x="0" y="4" width="72.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-10">
+        <rect x="0" y="0" width="72.5" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-10"/>
+        <line x1="6" y1="2" x2="66.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="36.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">NumPy</text>
+      </g>
+    </g>
+    <g transform="translate(184.0, 40)">
+      <rect x="0" y="4" width="81.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-11">
+        <rect x="0" y="0" width="81.5" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-11"/>
+        <line x1="6" y1="2" x2="75.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="40.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Pandas</text>
+      </g>
+    </g>
+    <g transform="translate(14.0, 80)">
+      <rect x="0" y="4" width="145.1" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-12">
+        <rect x="0" y="0" width="145.1" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-12"/>
+        <line x1="6" y1="2" x2="139.1" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="72.5" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Scikit-learn</text>
+      </g>
+    </g>
+    <g transform="translate(167.1, 80)">
+      <rect x="0" y="4" width="96.9" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-13">
+        <rect x="0" y="0" width="96.9" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-13"/>
+        <line x1="6" y1="2" x2="90.9" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="48.5" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">XGBoost</text>
+      </g>
+    </g>
+    <g transform="translate(272.0, 80)">
+      <rect x="0" y="4" width="68.0" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-14">
+        <rect x="0" y="0" width="68.0" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-14"/>
+        <line x1="6" y1="2" x2="62.0" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="34.0" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">SHAP</text>
+      </g>
     </g>
   </g>
-  <text x="26" y="147" class="mono" font-size="12" font-weight="700" fill="#ff354f">AI / ML</text>
-  <g transform="translate(144, 126)">
-    <rect x="0" y="4" width="150" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-3">
-      <rect x="0" y="0" width="150" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="144" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="75.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Machine Learning</text>
+  <!-- Tools -->
+  <g transform="translate(400, 212)">
+    <rect x="0" y="0" width="354" height="126" rx="14" fill="#0b1224" stroke="#1e2d4d" stroke-width="1.3"/>
+    <rect x="0" y="0" width="354" height="3" rx="1.5" fill="#247bff" opacity="0.9"/>
+    <circle cx="18" cy="21" r="4" fill="#247bff"/>
+    <text x="30" y="25.5" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">TOOLS</text>
+    <g transform="translate(14.0, 40)">
+      <rect x="0" y="4" width="51.9" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-15">
+        <rect x="0" y="0" width="51.9" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-15"/>
+        <line x1="6" y1="2" x2="45.9" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="26.0" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Git</text>
+      </g>
+    </g>
+    <g transform="translate(73.9, 40)">
+      <rect x="0" y="4" width="77.6" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-16">
+        <rect x="0" y="0" width="77.6" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-16"/>
+        <line x1="6" y1="2" x2="71.6" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="38.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">GitHub</text>
+      </g>
+    </g>
+    <g transform="translate(159.6, 40)">
+      <rect x="0" y="4" width="86.2" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-17">
+        <rect x="0" y="0" width="86.2" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-17"/>
+        <line x1="6" y1="2" x2="80.2" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="43.1" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">VS Code</text>
+      </g>
+    </g>
+    <g transform="translate(253.8, 40)">
+      <rect x="0" y="4" width="86.2" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-18">
+        <rect x="0" y="0" width="86.2" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-18"/>
+        <line x1="6" y1="2" x2="80.2" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="43.1" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Postman</text>
+      </g>
+    </g>
+    <g transform="translate(14.0, 80)">
+      <rect x="0" y="4" width="147.1" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-19">
+        <rect x="0" y="0" width="147.1" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-19"/>
+        <line x1="6" y1="2" x2="141.1" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="73.5" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Jupyter Notebook</text>
+      </g>
+    </g>
+    <g transform="translate(169.1, 80)">
+      <rect x="0" y="4" width="85.3" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-20">
+        <rect x="0" y="0" width="85.3" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-20"/>
+        <line x1="6" y1="2" x2="79.3" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="42.7" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Power BI</text>
+      </g>
+    </g>
+    <g transform="translate(262.4, 80)">
+      <rect x="0" y="4" width="77.6" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-21">
+        <rect x="0" y="0" width="77.6" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-21"/>
+        <line x1="6" y1="2" x2="71.6" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="38.8" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Tableau</text>
+      </g>
     </g>
   </g>
-  <g transform="translate(302, 126)">
-    <rect x="0" y="4" width="127" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-4">
-      <rect x="0" y="0" width="127" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="121" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="63.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Deep Learning</text>
+  <!-- Frameworks -->
+  <g transform="translate(26, 352)">
+    <rect x="0" y="0" width="354" height="86" rx="14" fill="#0b1224" stroke="#1e2d4d" stroke-width="1.3"/>
+    <rect x="0" y="0" width="354" height="3" rx="1.5" fill="#247bff" opacity="0.9"/>
+    <circle cx="18" cy="21" r="4" fill="#247bff"/>
+    <text x="30" y="25.5" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">FRAMEWORKS</text>
+    <g transform="translate(14.0, 40)">
+      <rect x="0" y="4" width="72.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-22">
+        <rect x="0" y="0" width="72.5" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-22"/>
+        <line x1="6" y1="2" x2="66.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="36.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">React</text>
+      </g>
+    </g>
+    <g transform="translate(94.5, 40)">
+      <rect x="0" y="4" width="72.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-23">
+        <rect x="0" y="0" width="72.5" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-23"/>
+        <line x1="6" y1="2" x2="66.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="36.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Flask</text>
+      </g>
+    </g>
+    <g transform="translate(175.0, 40)">
+      <rect x="0" y="4" width="90.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-24">
+        <rect x="0" y="0" width="90.5" height="30" rx="7" fill="#101a34" stroke="#247bff" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-24"/>
+        <line x1="6" y1="2" x2="84.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="45.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">FastAPI</text>
+      </g>
     </g>
   </g>
-  <g transform="translate(437, 126)">
-    <rect x="0" y="4" width="56" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-5">
-      <rect x="0" y="0" width="56" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="50" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="28.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">RAG</text>
+  <!-- Databases -->
+  <g transform="translate(400, 352)">
+    <rect x="0" y="0" width="354" height="86" rx="14" fill="#0b1224" stroke="#1e2d4d" stroke-width="1.3"/>
+    <rect x="0" y="0" width="354" height="3" rx="1.5" fill="#ff354f" opacity="0.9"/>
+    <circle cx="18" cy="21" r="4" fill="#ff354f"/>
+    <text x="30" y="25.5" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">DATABASES</text>
+    <g transform="translate(14.0, 40)">
+      <rect x="0" y="4" width="90.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-25">
+        <rect x="0" y="0" width="90.5" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-25"/>
+        <line x1="6" y1="2" x2="84.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="45.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">MongoDB</text>
+      </g>
     </g>
-  </g>
-  <g transform="translate(501, 126)">
-    <rect x="0" y="4" width="56" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-6">
-      <rect x="0" y="0" width="56" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="50" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="28.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">MCP</text>
-    </g>
-  </g>
-  <g transform="translate(565, 126)">
-    <rect x="0" y="4" width="57" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-7">
-      <rect x="0" y="0" width="57" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="51" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="28.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">LLMs</text>
-    </g>
-  </g>
-  <g transform="translate(144, 168)">
-    <rect x="0" y="4" width="127" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-8">
-      <rect x="0" y="0" width="127" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="121" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="63.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Data Analysis</text>
-    </g>
-  </g>
-  <text x="26" y="247" class="mono" font-size="12" font-weight="700" fill="#247bff">FRAMEWORKS</text>
-  <g transform="translate(144, 226)">
-    <rect x="0" y="4" width="65" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-9">
-      <rect x="0" y="0" width="65" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="59" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="32.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">React</text>
-    </g>
-  </g>
-  <g transform="translate(217, 226)">
-    <rect x="0" y="4" width="65" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-10">
-      <rect x="0" y="0" width="65" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="59" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="32.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Flask</text>
-    </g>
-  </g>
-  <g transform="translate(290, 226)">
-    <rect x="0" y="4" width="80" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-11">
-      <rect x="0" y="0" width="80" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="74" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="40.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">FastAPI</text>
-    </g>
-  </g>
-  <text x="26" y="305" class="mono" font-size="12" font-weight="700" fill="#ff354f">LIBRARIES</text>
-  <g transform="translate(144, 284)">
-    <rect x="0" y="4" width="72" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-12">
-      <rect x="0" y="0" width="72" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="66" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="36.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">OpenCV</text>
-    </g>
-  </g>
-  <g transform="translate(224, 284)">
-    <rect x="0" y="4" width="65" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-13">
-      <rect x="0" y="0" width="65" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="59" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="32.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">NumPy</text>
-    </g>
-  </g>
-  <g transform="translate(297, 284)">
-    <rect x="0" y="4" width="72" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-14">
-      <rect x="0" y="0" width="72" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="66" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="36.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Pandas</text>
-    </g>
-  </g>
-  <g transform="translate(377, 284)">
-    <rect x="0" y="4" width="119" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-15">
-      <rect x="0" y="0" width="119" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="113" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="59.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Scikit-learn</text>
-    </g>
-  </g>
-  <g transform="translate(504, 284)">
-    <rect x="0" y="4" width="80" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-16">
-      <rect x="0" y="0" width="80" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="74" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="40.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">XGBoost</text>
-    </g>
-  </g>
-  <g transform="translate(592, 284)">
-    <rect x="0" y="4" width="57" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-17">
-      <rect x="0" y="0" width="57" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="51" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="28.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">SHAP</text>
-    </g>
-  </g>
-  <text x="26" y="363" class="mono" font-size="12" font-weight="700" fill="#247bff">DATABASES</text>
-  <g transform="translate(144, 342)">
-    <rect x="0" y="4" width="80" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-18">
-      <rect x="0" y="0" width="80" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="74" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="40.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">MongoDB</text>
-    </g>
-  </g>
-  <g transform="translate(232, 342)">
-    <rect x="0" y="4" width="65" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-19">
-      <rect x="0" y="0" width="65" height="31" rx="8" fill="#0f182f" stroke="#247bff" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="59" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="32.5" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Redis</text>
-    </g>
-  </g>
-  <text x="26" y="421" class="mono" font-size="12" font-weight="700" fill="#ff354f">TOOLS</text>
-  <g transform="translate(144, 400)">
-    <rect x="0" y="4" width="56" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-20">
-      <rect x="0" y="0" width="56" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="50" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="28.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Git</text>
-    </g>
-  </g>
-  <g transform="translate(208, 400)">
-    <rect x="0" y="4" width="72" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-21">
-      <rect x="0" y="0" width="72" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="66" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="36.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">GitHub</text>
-    </g>
-  </g>
-  <g transform="translate(288, 400)">
-    <rect x="0" y="4" width="80" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-22">
-      <rect x="0" y="0" width="80" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="74" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="40.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">VS Code</text>
-    </g>
-  </g>
-  <g transform="translate(376, 400)">
-    <rect x="0" y="4" width="80" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-23">
-      <rect x="0" y="0" width="80" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="74" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="40.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Postman</text>
-    </g>
-  </g>
-  <g transform="translate(464, 400)">
-    <rect x="0" y="4" width="150" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-24">
-      <rect x="0" y="0" width="150" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="144" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="75.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Jupyter Notebook</text>
-    </g>
-  </g>
-  <g transform="translate(622, 400)">
-    <rect x="0" y="4" width="88" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-25">
-      <rect x="0" y="0" width="88" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="82" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="44.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Power BI</text>
-    </g>
-  </g>
-  <g transform="translate(144, 442)">
-    <rect x="0" y="4" width="80" height="31" rx="8" fill="#040711" stroke="#1e293b" stroke-width="1"/>
-    <g class="key-26">
-      <rect x="0" y="0" width="80" height="31" rx="8" fill="#0f182f" stroke="#ff354f" stroke-opacity="0.68" stroke-width="1.3"/>
-      <line x1="6" y1="2" x2="74" y2="2" stroke="#334155" stroke-width="1" opacity="0.7"/>
-      <text x="40.0" y="20" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Tableau</text>
+    <g transform="translate(112.5, 40)">
+      <rect x="0" y="4" width="72.5" height="30" rx="7" fill="#040710" stroke="#172036" stroke-width="1"/>
+      <g class="key-26">
+        <rect x="0" y="0" width="72.5" height="30" rx="7" fill="#101a34" stroke="#ff354f" stroke-opacity="0.58" stroke-width="1.2" class="key-cap-26"/>
+        <line x1="6" y1="2" x2="66.5" y2="2" stroke="#334155" stroke-width="1" opacity="0.65"/>
+        <text x="36.2" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#f8fafc">Redis</text>
+      </g>
     </g>
   </g>
 </svg>

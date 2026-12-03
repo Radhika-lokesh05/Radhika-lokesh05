@@ -1,7 +1,5 @@
 ![Introduction](./assets/intro.svg?v=1)
 
-![Right Now](./assets/right-now.svg?v=1)
-
 ![Tech Toolkit](./assets/toolkit.svg?v=1)
 
 ![Developer Card](./assets/card.svg?v=1)
